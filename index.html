@@ -1,0 +1,664 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark"><meta name="referrer" content="no-referrer">
+<title>下班以后，读庄子 · 选片室</title>
+<meta name="theme-color" content="#0d0e13">
+<meta name="description" content="周五收到一句“周一找我一下”，整个周末都在猜。从八个今天的困惑，读懂庄子的故事。">
+<meta name="robots" content="noindex,follow">
+<meta property="og:type" content="website"><meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="下班以后，读庄子 · 选片室">
+<meta property="og:description" content="周五收到一句“周一找我一下”，整个周末都在猜。从八个今天的困惑，读懂庄子的故事。">
+<meta property="og:url" content="https://heyi-oliver.github.io/zhuangzi/">
+<meta property="og:image" content="https://heyi-oliver.github.io/zhuangzi/art/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="675">
+<meta property="og:image:alt" content="金色日光下展开双翅的大鹏，《下班以后，读庄子》">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<style>
+:root{--black:#0d0e13;--coal:#16171f;--ink:#faf0db;--gold:#efbf7d;--moss:#aba9a5;--line:#ffffff21;--serif:"Source Han Serif CN","Songti SC","Noto Serif CJK SC","STSong","SimSun",serif;--sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans CJK SC","Microsoft Yahei",sans-serif;--tnum:"SF Mono",Menlo,Consolas,monospace;--unit:clamp(18px,4.6vw,84px)}
+*{box-sizing:border-box}
+html{background:var(--black);color:var(--ink);font:16px/1.6 var(--sans);scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at 22% 18%,#1d182288,transparent 44%)}
+body:has(dialog[open]){overflow:hidden}
+button,a{font:inherit;color:inherit;text-decoration:none;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+button{padding:0;border:none;background:none;text-align:inherit}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var(--gold);outline-offset:4px;border-radius:5px}
+button:disabled{opacity:.42;cursor:default}button:hover,a:hover,summary:hover{color:var(--gold)}
+h1,h2,h3,p,ul,figure{margin:0}h1,h2,h3{font-family:var(--serif);font-weight:700}svg{width:20px;height:20px;vertical-align:middle;flex-shrink:0;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linejoin:round;stroke-linecap:round}
+[hidden]{display:none!important}.container{max-width:1500px;margin:auto;padding:0 var(--unit)}
+.flex,.head,.tools,.btn,.cap,.labels,.minor,.selector,.meta,.row,.drawer,.subbar,.menu,.chapter,.readnav,.progress,.pill{display:flex;align-items:center}
+.head{height:76px;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:13px;font:700 21px var(--serif);letter-spacing:.18em}
+.logo svg{width:51px;height:38px;color:#fdc47f}
+.tools{gap:14px}.tools button{font-size:14px;display:flex;gap:9px;align-items:center;min-height:44px}
+.tools em{font-style:normal;color:var(--gold);font-weight:600;font-size:14px}
+.divider{height:15px;width:1px;background:var(--line);margin:0 5px}
+.top{isolation:isolate;position:relative;display:flex;align-items:center;min-height:320px;aspect-ratio:2.79;background:#1a1118;border-radius:11px;overflow:hidden;padding:3.6% 5.4%;box-shadow:0 12px 44px #0001,inset 0 0 0 1px #ecc48720}
+.top img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover;object-position:64% 59%;z-index:-2}
+.kicker{font-size:clamp(12px,1.1vw,16px);letter-spacing:.32em;color:#ffd397;font-weight:500}
+.kicker:before{content:"";display:inline-block;vertical-align:middle;height:1px;width:35px;background:currentColor;margin-right:13px;opacity:.76}
+.top h1{margin:18px 0 27px;font-size:clamp(46px,5.05vw,81px);line-height:1.19;letter-spacing:.095em;text-shadow:0 2px 25px #0c0b12}
+.top h1 i{color:#ffd696;font-style:normal}
+.menu{gap:12px;flex-wrap:wrap}
+.btn,.pill{justify-content:center;gap:8px;border-radius:6px;background:#18191fbf;border:1px solid #fff3;padding:0 18px;min-height:44px;font-size:14px;font-weight:500;transition:background .2s,transform .24s}
+.btn:hover,.pill:hover{background:#303139;color:var(--ink);border-color:#fff5}
+.key{background:var(--ink);color:#17131a;font-weight:650;border-color:transparent}.key:hover{background:#ffd9a1;color:#151011}
+.key small{font:500 12px var(--tnum);margin-left:6px;border-left:1px solid #21190430;padding-left:13px}
+.btn svg{width:17px;height:17px}.play{fill:currentColor;stroke:none}
+main{padding-bottom:8px}
+#listing{scroll-margin-top:24px}.selector{margin:43px 0 22px;gap:16px;justify-content:space-between}
+.selector h2,.bar h2{font-size:26px;letter-spacing:.07em;line-height:1.35}
+.filter{display:flex;gap:24px;align-items:center;color:var(--moss);font-size:14px}.filter button{padding:6px 0;position:relative;min-height:42px}
+.filter button[aria-pressed=true]{color:var(--gold)}
+.filter button[aria-pressed=true]:after{content:"";position:absolute;bottom:0;left:0;right:0;height:2px;background:currentColor}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:34px clamp(14px,1.6vw,26px)}
+article{min-width:0;position:relative}
+.selectfilm{display:flex;flex-direction:column;gap:0;width:100%}
+.pic{position:relative;display:block;overflow:hidden;width:100%;aspect-ratio:4/3;border-radius:8px;background:var(--coal);isolation:isolate;box-shadow:0 1px 2px #0004}
+.pic:after{content:"";position:absolute;inset:0;background:linear-gradient(160deg,#0001 8%,transparent 30%,transparent 69%,#0005);box-shadow:inset 0 0 0 1px #fff1;border-radius:inherit}
+.pic img{width:100%;height:100%;object-fit:cover;transition:transform .55s;display:block}
+.selectfilm:hover img,.selectfilm:focus-visible img{transform:scale(1.045)}
+.picker{position:absolute;right:10px;top:10px;display:grid;place-items:center;width:37px;height:37px;border-radius:50%;color:#fff5e2;background:#10121aca;backdrop-filter:blur(8px);border:1px solid #ffffff28;z-index:2}
+.picker svg{width:18px;height:18px}.picked svg[data-ico="mark"]{fill:currentColor;color:var(--gold)}
+.time{position:absolute;right:10px;bottom:10px;font:12px/1.7 var(--tnum);padding:1px 7px;border-radius:4px;background:#0b0b11bf;color:#fff5e6;z-index:1}
+.cap{margin:14px 0 5px;color:#bfb7ac;font-size:13px;line-height:1.5;gap:9px}
+.nid{font:500 14px var(--tnum);letter-spacing:.03em;color:var(--gold)}
+.cap .name{color:#f2dfbd;font-weight:500}.cap .name:after{content:"";height:10px;width:1px;display:inline-block;margin:0 0 0 9px;background:#ffffff38}
+.cap .shape{font-size:12px;white-space:nowrap}
+.hook{font:650 clamp(18px,1.43vw,24px)/1.5 var(--serif);letter-spacing:.018em;text-wrap:pretty}
+.empty{padding:46px 0;line-height:2;color:#c7c1b5;font-size:16px;text-align:center}
+.subbar{justify-content:space-between;margin:50px 0 22px;padding-top:31px;border-top:1px solid var(--line)}
+.subbar h2{font-size:23px;letter-spacing:.05em}
+.subbar span{color:var(--moss);font-size:13px}
+#extras{grid-template-columns:repeat(3,minmax(0,1fr))}
+#extras .selectfilm{display:grid;grid-template-columns:37% 1fr;column-gap:16px;align-items:center;grid-template-rows:auto auto}
+#extras .pic{grid-row:1/3;aspect-ratio:.94}
+#extras .time{right:auto;left:7px;bottom:8px}
+#extras .picker{top:5px;right:calc(63% + 5px);width:33px;height:33px}
+#extras .cap{margin:0 0 6px;align-self:end}
+#extras .hook{font-size:19px;line-height:1.42;align-self:start}
+#extras .cap .name:after,#extras .cap .shape{display:none}
+footer{border-top:1px solid var(--line);margin:48px 0 0;padding:22px 0 36px;color:#a9a6a1;font-size:13px;line-height:1.94;display:flex;justify-content:space-between;gap:26px}
+footer p{max-width:810px}footer a{white-space:nowrap;color:var(--gold)}
+dialog{margin:auto;max-height:96vh;max-height:96dvh;max-width:none;padding:0;border:1px solid #ffffff23;color:var(--ink);background:#121319;border-radius:12px;box-shadow:0 30px 124px #000a;overscroll-behavior:contain}
+dialog::backdrop{background:#030407ed;backdrop-filter:blur(12px)}
+#room{width:min(96vw,1460px)}
+.drawer{height:61px;justify-content:space-between;padding:0 20px;background:#15161c;border-bottom:1px solid var(--line);gap:15px}
+.drawer .flex{gap:15px}.drawer h2{font:600 19px var(--serif);letter-spacing:.04em}
+.x{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:#ffffff09}
+.x:hover{background:#ffffff15}.x svg{width:21px;height:21px}
+.stage{display:grid;grid-template-columns:minmax(0,1fr) clamp(315px,29vw,410px);height:min(76vh,790px);height:min(76dvh,790px);min-height:420px}
+.screen{position:relative;display:grid;place-items:center;min-width:0;min-height:0;background:#040509;overflow:hidden}
+#movie{display:block;position:absolute;width:100%;height:100%;inset:0;object-fit:contain}
+#failure{position:absolute;top:8%;left:9%;right:9%;text-align:center;background:#2b1f16ee;color:#ffe0b6;font-size:14px;padding:12px;border-radius:9px}
+#details{padding:24px 25px 28px;min-width:0;overflow:auto;scrollbar-color:#69625b #16161c;scrollbar-width:thin}
+#details .meta{font-size:13px;color:#eec98b;gap:9px;margin-bottom:11px;flex-wrap:wrap}
+#details h3{font-weight:700;font-size:clamp(22px,1.83vw,30px);line-height:1.44;letter-spacing:.022em;text-wrap:pretty}
+#details p{font-size:14px;color:#c3bfb8;line-height:1.88;margin:12px 0}
+#details .menu{gap:8px;margin:18px 0}.pill{min-height:39px;padding:0 12px;color:#e6dac6;background:#ffffff07;font-size:13px;gap:7px}.pill svg{width:15px;height:15px}
+#details .pages{display:flex;flex-direction:column;gap:1px;margin-top:8px}
+.chapter{padding:7px 2px;gap:16px;line-height:1.6;font-size:14px;color:#d8d1c5}
+.chapter time{font:13px var(--tnum);color:#a09890}
+.chapter:hover,.chapter.hot time,.chapter.hot{color:var(--gold)}.chapter.hot:after{content:"";height:5px;width:5px;border-radius:50%;background:currentColor}
+.chaplabel{font-size:13px;color:#a8a59d;margin-top:19px;border-top:1px solid var(--line);padding-top:15px;letter-spacing:.07em}
+#details .note{font-size:12px;color:#a9a59d;line-height:1.67}
+#details blockquote{margin:12px 0 8px;color:var(--gold);font:600 18px/1.76 var(--serif)}
+details{border-top:1px solid var(--line);padding:12px 0;margin-top:9px}summary{font-size:14px;cursor:pointer;color:#f5e8d5;font-weight:500}
+#details details p{font-size:14px;margin:10px 0;line-height:1.85}#details .source{font-size:13px;color:#edc58b;text-decoration:underline;text-underline-offset:4px;margin-right:9px}
+.readnav{flex-wrap:wrap;gap:7px 16px;font-size:13px;margin-top:9px}.readnav a,.readnav button{color:#e2be89}.readnav a:hover,.readnav button:hover{color:var(--ink)}
+.subfoot{padding-top:15px;border-top:1px solid var(--line);margin-top:8px}
+.controls{justify-content:space-between;border-top:1px solid var(--line);padding:10px 21px;font-size:14px;color:#d0caba;background:#17181e}
+.controls button{display:flex;align-items:center;gap:7px;min-height:34px}.controls svg{width:15px;height:15px}
+#flash{width:min(94vw,990px)}
+.flashbox{display:grid;place-items:center;background:#040509;height:min(66dvh,637px);position:relative;padding:0 16px}
+#sample{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+#after{text-align:center;max-width:558px;padding:24px 12px}#after h2{font-family:var(--serif);font-size:clamp(23px,3vw,34px);line-height:1.48}
+#after p{margin:12px 0 25px;font-size:15px;line-height:1.85;color:#c8c1b6}.menu.center{justify-content:center}
+#progress{font:13px var(--tnum);color:var(--gold)}
+.flashhint{color:#b2aaa0;font-size:13px}
+@media(max-width:1080px){
+ .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ #extras{grid-template-columns:repeat(3,minmax(0,1fr))}
+ #extras .selectfilm{display:flex}#extras .pic{aspect-ratio:4/3}#extras .picker{top:10px;right:10px}
+ #extras .cap{align-self:start;margin:14px 0 5px}#extras .hook{font-size:18px}
+}
+@media(max-width:860px){
+ .top{aspect-ratio:2.28}.top:before{content:'';z-index:-1;position:absolute;inset:0;background:linear-gradient(90deg,#0d0d15bb,#0d0d1555 42%,transparent 67%)}
+ .top h1{margin:13px 0 21px;font-size:46px}.btn{font-size:13px;padding:0 14px}
+ .grid,#extras{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .selector{margin-top:30px}.filter{gap:17px}footer{flex-direction:column;gap:9px}
+ .stage{height:auto;min-height:0;display:block}.screen{height:min(54vw,60dvh);min-height:205px}
+ #room[data-layout=tall] .screen{height:min(69dvh,164vw)}#details{padding:20px 21px;overflow:visible}
+ #room{width:min(100%,740px);max-height:100dvh;border-radius:9px}
+ .drawer{position:sticky;top:0;z-index:3;height:55px;padding:0 13px}.drawer h2{font-size:17px}
+ #details .menu{margin:15px 0}.chaplabel{margin-top:14px}
+}
+@media(max-width:580px){
+ .head{height:63px}.logo{font-size:17px;letter-spacing:.12em;gap:7px}.logo svg{width:35px}.tools{gap:11px}
+ .tools button{font-size:13px;gap:5px}.tools button svg{width:16px}.tools .divider{margin:0}
+ .top{aspect-ratio:.98;min-height:0;align-items:end;padding:22px 17px;border-radius:8px}
+ .top img{object-position:74.5% 30%;height:83%;object-fit:cover}
+ .top:before{background:linear-gradient(0deg,#0e1018 0%,#12111c 17%,#170f1ba6 37%,transparent 63%),linear-gradient(45deg,#0e0f19b8,transparent 72%)}
+ .kicker{font-size:11px;letter-spacing:.24em}.kicker:before{width:17px;margin-right:8px}
+ .top h1{font-size:clamp(29px,8.8vw,46px);margin:12px 0 19px;letter-spacing:.034em}.top h1 br{display:none}
+ .top .menu{gap:9px}.top .btn{min-height:39px;padding:0 12px;gap:5px}.top .key small{padding-left:8px;margin-left:3px}
+ .selector{align-items:center;margin:27px 0 16px;gap:8px}.selector h2,.subbar h2{font-size:21px}.filter{font-size:13px;gap:15px}
+ .grid,#extras{column-gap:13px;row-gap:25px}.picker,#extras .picker{top:6px;right:6px;width:33px;height:33px}.picker svg{width:16px;height:16px}
+ .time{font-size:11px;right:6px;bottom:7px;padding:0 5px}.pic{border-radius:6px}
+ .cap,#extras .cap{font-size:12px;gap:6px;margin:10px 0 4px;line-height:1.55}.nid{font-size:12px}
+ .cap .name:after{display:none}.cap .shape{display:none}.hook,#extras .hook{font-size:17px}
+ .subbar{margin:33px 0 16px;padding-top:22px;gap:9px;align-items:start;flex-direction:column}.subbar span{font-size:12px}
+ footer{font-size:12px;margin-top:34px}.flashhint{font-size:12px}
+ #room{border-radius:0;border:0}.controls{padding:10px 14px}.drawer .flex{gap:10px}.drawer .flex .btn{min-height:34px;padding:0 10px}
+ #flash{width:100%;border-radius:0}.flashbox{height:69dvh}
+}
+@media(max-width:378px){
+ .top .key small,.tools .divider,.flashhint{display:none}.menu .btn{font-size:12px}.top .menu{gap:7px}
+ .logo{letter-spacing:.04em}.tools button svg{display:none}.hook,#extras .hook{font-size:16px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+/* Web player and native sharing */
+*{-webkit-text-size-adjust:100%}
+button:focus:not(:focus-visible),summary:focus:not(:focus-visible){outline:0}
+body{min-height:100vh}
+html:has(dialog[open]),body:has(dialog[open]){overflow:hidden;overscroll-behavior:none}
+.head{padding-top:env(safe-area-inset-top);height:calc(76px + env(safe-area-inset-top))}
+.container{padding-left:max(var(--unit),env(safe-area-inset-left));padding-right:max(var(--unit),env(safe-area-inset-right));padding-bottom:env(safe-area-inset-bottom)}
+#main{scroll-margin-top:1.5rem}
+#listing{scroll-margin-top:8px}
+.selectfilm .hook{font-weight:650}
+#flash .flashbox{min-height:260px}
+#introBtns .btn,#share .pill{min-height:44px}
+#room{scrollbar-width:thin;scrollbar-color:#575154 #121319}
+#room .x{width:42px;height:42px;flex-shrink:0}
+.drawer .flex{min-width:0}
+.drawer h2{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.drawer .fo{flex:none;gap:10px}
+.drawer .fo .pill{white-space:nowrap}
+.drawer .send{width:42px;padding:0;min-height:42px}
+.drawer .send svg{width:19px;height:19px}
+.screen{overflow:hidden}
+.screen #movie{background:#05060a}
+#begin{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:65px;height:65px;background:#0a0a0ddd;border:1px solid #fbe3cabb;backdrop-filter:blur(9px);border-radius:50%;display:grid;place-items:center;box-shadow:0 5px 28px #0006;color:var(--ink)}
+#begin svg{width:27px;height:27px;margin-left:4px}
+#buffer{position:absolute;width:36px;height:36px;top:calc(50% - 18px);left:calc(50% - 18px);border-radius:50%;border:3px solid #fff9;border-top-color:#b34b25;pointer-events:none;animation:spin 1s infinite linear;filter:drop-shadow(0 2px 8px #000b)}
+@keyframes spin{to{transform:rotate(360deg)}}
+#slow{position:absolute;bottom:25%;padding:9px 14px;background:#111117ed;border:1px solid #f9e0be44;color:#ffe1b7;border-radius:24px;font-size:14px}
+#failure{top:50%;transform:translateY(-50%);padding:15px 10px;background:#211a14ef;line-height:1.8;border:1px solid #ffe1b739}
+#failure a,#failure button{display:inline-block;padding:6px 12px;color:#ffd495;text-decoration:underline;text-underline-offset:4px}
+#movie::cue{color:white}
+#details .menu{margin:14px 0;gap:10px 14px}
+#details .menu status,#mode{font-size:13px;color:#c5bfb2}
+#details .menu .pill{min-height:42px}
+#details .chapter{min-height:42px}
+#details summary{min-height:40px;line-height:40px}
+#details details{padding:5px 0;margin:5px 0}
+#details .readnav button{padding:8px 0;font-size:14px}
+.shareIcon{width:20px;height:20px}
+#message{position:fixed;bottom:max(24px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);margin:0;inset:auto auto max(24px,env(safe-area-inset-bottom)) 50%;border:1px solid #e9c69355;border-radius:10px;background:#231c17f5;color:#fff0d4;padding:10px 19px;min-width:160px;text-align:center;max-width:92vw;box-shadow:0px 6px 30px #0007;z-index:1200;font-size:14px;line-height:1.6;pointer-events:none}
+#copyDialog{padding:19px 22px 25px;max-width:92vw;width:480px}
+#copyDialog h2{font-size:21px}
+#copyDialog .flex{justify-content:space-between;gap:15px}
+#copyDialog input{width:100%;font:16px/1.4 var(--sans);border-radius:6px;padding:11px 12px;color:var(--ink);border:1px solid #aaa5;background:#08090e}
+#copyDialog p{margin:10px 0 13px;color:#d2c9bc;font-size:14px}
+#listinfo{color:var(--moss);font-size:14px;margin:-7px 0 19px}
+.filter{gap:17px}
+#sharedtab{white-space:nowrap}
+#returnToList{margin-left:14px;border-bottom:1px solid var(--gold);color:var(--gold)}
+footer .services{text-align:right;align-content:start;font-size:14px}
+footer .services a{display:inline-block;padding:5px 0}
+#curnum{flex-shrink:0}
+#showlistpreview{margin-top:20px}
+@media (max-width:860px){
+ footer .services{text-align:left}
+ .head{height:calc(66px + env(safe-area-inset-top))}
+ .drawer{position:sticky;z-index:5}
+ #room{max-height:100vh;max-height:100dvh;border-width:0}
+ #room .stage{height:auto}
+ #room .screen{width:100%;height:auto;min-height:0;aspect-ratio:16/9;max-height:70vh;max-height:70dvh}
+ #room[data-layout=tall] .screen{aspect-ratio:auto;max-height:none;height:min(177.778vw,calc(100vh - 153px));height:min(177.778vw,calc(100dvh - 153px - env(safe-area-inset-top) - env(safe-area-inset-bottom)))}
+ .controls{padding-bottom:calc(10px + env(safe-area-inset-bottom))}
+ .controls button{min-height:42px}
+ #details h3{font-size:23px}
+ #details p{font-size:15px;line-height:1.75}
+ #details details p{font-size:15px}
+ #details summary,.chapter{font-size:15px}
+ .filter button{min-height:44px}
+ .selector{flex-wrap:wrap}
+ .selector .filter{gap:16px}
+ .drawer .fo .pill{min-height:40px}
+ #room .drawer{height:calc(54px + env(safe-area-inset-top));padding-top:env(safe-area-inset-top);padding-left:max(12px,env(safe-area-inset-left));padding-right:max(12px,env(safe-area-inset-right))}
+ #room .drawer .fo{gap:5px}
+ #room .drawer .fo .pill{background:none;border:none}
+ #room .drawer .fo .send{width:39px}
+ #room .drawer .fo .send svg{width:19px;height:19px}
+ #room .drawer .fo #markfilm{padding:0 7px;font-size:13px}
+ #room .drawer .fo #markfilm svg{width:17px;height:17px}
+ .drawer .flex{gap:9px}
+ #room .x{width:38px;height:38px}
+}
+@media (max-width:580px) {
+ .head{height:calc(60px + env(safe-area-inset-top))}
+ .picker,#extras .picker{width:36px;height:36px;right:6px;top:6px}
+ .pic{border-radius:7px}
+ .picker:after{content:"";position:absolute;inset:-5px}
+ .filter button:before{content:"";position:absolute;inset:0 -6px}
+ .tools button{font-size:14px}
+ .top .menu .btn{min-height:43px}
+ .top h1{margin-bottom:16px}
+ .top{padding-bottom:18px}
+ .drawer{gap:6px}
+ .controls{padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}
+ #room .stage #details{padding:18px 19px 24px}
+ #details .menu{margin:12px 0 15px}
+ .drawer h2{font-size:17px}
+ #room .drawer .flex:first-child{max-width:calc(100vw - 190px)}
+ .selector .filter{gap:14px}
+ #details .chaplabel{margin-top:14px}
+ #flash .flashbox{height:68vh;height:68dvh}
+ #introBtns .btn{flex:none}
+ #listing:has(#sharedtab:not([hidden])) .filter{gap:14px}
+}
+@media(max-width:378px){
+ .tools button{font-size:13px}
+ #curnum{display:none}
+ #room .drawer .fo{gap:0}
+ #room .drawer .fo #markfilm{font-size:12px}
+ #room .drawer .flex:first-child{max-width:calc(100vw - 168px)}
+ .drawer h2{font-size:16px}
+ .selector .filter{gap:13px}
+ .top{aspect-ratio:.96}
+}
+@media(max-height:520px) and (orientation:landscape){
+ #room{max-width:none;width:100vw;max-height:100vh;max-height:100dvh;border-radius:0;border:0}
+ #room .drawer{height:46px;position:sticky;top:0;z-index:7;background:#14151b;gap:8px}
+ #room .stage{display:block;height:auto}
+ #room .stage #details{overflow:visible;max-width:780px;margin:0 auto;padding-left:max(25px,env(safe-area-inset-left));padding-right:max(25px,env(safe-area-inset-right))}
+ #room .stage .screen,#room[data-layout=tall] .stage .screen{height:calc(100vh - 46px);height:calc(100dvh - 46px);max-height:none;width:100%;aspect-ratio:auto}
+ #flash{max-height:100dvh}
+ #flash .flashbox{min-height:0;height:calc(100dvh - 102px)}
+ #flash .drawer{height:47px}#flash .controls{padding:5px 16px}
+ #after{padding:8px 14px}
+ #after p{margin:6px 0 12px}
+ #after h2{font-size:24px}
+}
+@media(prefers-reduced-motion:reduce){#buffer{animation:none}}
+
+@media(max-width:580px){
+ #room[data-layout=wide] #begin{width:47px;height:47px;left:auto;right:15px;top:14px;transform:none}
+ #room[data-layout=wide] #begin svg{width:19px;height:19px;margin-left:2px}
+ #room[data-layout=tall] #begin{width:58px;height:58px}
+}
+
+dialog.old{position:fixed;inset:0;z-index:99;max-width:100%;max-height:100vh;overflow:auto;margin:auto;background:#111218}
+@supports not (height:100dvh){.stage{height:75vh}.screen{height:54vw}#room[data-layout=tall] .screen{height:72vh}.flashbox{height:65vh}}
+@supports not (aspect-ratio:1/1){.pic{padding-bottom:75%}.pic img{position:absolute}.top{min-height:340px}.screen{height:55vw}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="display:none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<symbol id="ico-shareIcon" viewBox="0 0 24 24"><path d="M12 15V2m-5 5 5-5 5 5M7 10H4a1 1 0 0 0-1 1v9a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-9a1 1 0 0 0-1-1h-3"/></symbol>
+<symbol id="ico-play" viewBox="0 0 24 24"><path d="M6 3.6Q6 2 7.7 3l14 8q1.5 1 0 2l-14 8Q6 22 6 20.4Z"/></symbol>
+<symbol id="ico-mark" viewBox="0 0 24 24"><path d="M5 21V4Q5 2.5 6.5 2.5h11Q19 2.5 19 4v17l-7-4.8Z"/></symbol>
+<symbol id="ico-close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19L19 5"/></symbol>
+<symbol id="ico-next" viewBox="0 0 24 24"><path d="M9 4l8 8-8 8"/></symbol>
+<symbol id="ico-back" viewBox="0 0 24 24"><path d="M15 4l-8 8 8 8"/></symbol>
+<symbol id="ico-stop" viewBox="0 0 24 24"><path d="M9 2h6m-3 0v3m6 2 2-2m-8 8V8"/><circle cx="12" cy="13.5" r="8.6"/></symbol>
+<symbol id="ico-out" viewBox="0 0 24 24"><path d="M14 3h7v7M21 3 10 14M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7q0-2 2-2h5"/></symbol>
+</svg>
+<div class="container">
+<header class="head">
+ <div class="logo">
+  <svg viewBox="0 0 70 42" aria-hidden="true"><path fill="#ec783f" stroke="none" d="M19 27a16 16 0 1 1 32 0q-18-6-32 0Z"/><path d="M2 28q13-5 30 0t35-3M6 34c11-6 29 6 55-1M17 39q16-1 29 0" stroke-width="1.5"/><path d="M1 13q21-2 30 7Q39 8 66 4Q41 12 32 24Q15 13 1 13Z" stroke="#101219" stroke-width="1.9" fill="#f9da9a"/></svg>
+  庄子放映室
+ </div>
+ <div class="tools"><button data-act="send" aria-label="分享选片室"><svg aria-hidden="true"><use href="#ico-shareIcon"/></svg>分享</button><i class="divider"></i>
+ <button data-act="saved"><svg aria-hidden="true"><use href="#ico-mark"/></svg>已选 <em id="counter">0</em></button></div>
+</header>
+<main>
+<section class="top" aria-label="选片预告">
+ <img alt="" src="art/sky.webp" width="1760" height="659" srcset="art/sky-sm.webp 1080w, art/sky.webp 1760w" sizes="(max-width:580px) 100vw, 96vw" fetchpriority="high">
+ <div>
+ <p class="kicker">都市生活短片集</p>
+ <h1>下班以后，<br><i>读庄子</i></h1>
+ <div class="menu" id="introBtns"><button class="btn key" data-watch="00"><svg class="play" aria-hidden="true"><use href="#ico-play"/></svg>看预告<small>00:46</small></button>
+ <button class="btn" data-act="test"><svg aria-hidden="true"><use href="#ico-stop"/></svg>只看第一秒</button></div>
+ </div>
+</section>
+<div class="selector" id="listing">
+ <h2 id="title">八个故事</h2>
+ <nav class="filter" aria-label="筛选"><button data-filter="rec" aria-pressed="false" id="sharedtab" hidden>推荐</button><button data-filter="all" aria-pressed="true">全部</button><button data-filter="w" aria-pressed="false">横屏</button><button data-filter="t" aria-pressed="false">竖屏</button><button data-filter="save" aria-pressed="false">已选</button></nav>
+</div>
+<div id="listinfo" hidden>这是分享给你的片单。<button id="returnToList" data-filter="all">浏览全部</button></div><div class="grid" id="main"></div>
+<div class="empty" id="empty" hidden>点画面右上角的书签，就能把想再看的片子放在这里。</div>
+<div class="menu" id="share" style="margin-top:24px" hidden><button class="pill" data-act="sendlist"><svg aria-hidden="true"><use href="#ico-shareIcon"/></svg>分享选中影片</button><span style="font-size:13px;color:var(--moss)">收藏保存在本机</span></div>
+<section id="appendix">
+ <div class="subbar"><h2>同题长版与早期试作</h2><span>04 与 10 讲同一个周末，01 和 02 是最初的两个故事。</span></div>
+ <div class="grid" id="extras"></div>
+</section>
+</main>
+<footer>
+<p>片中现代人物与情节均为虚构。故事讨论有 Gemini 参与，画面由代码逐帧绘制。配乐、拟音及普通话合成旁白由 Sound 制作，《尾巴》《鼓盆》采用画面文字叙事。<br>无需登录，点击影片即可观看。片单仅保存在此浏览器。</p>
+<div class="services"><a href="first.html">只看一秒 · 独立盲看 ↗</a></div>
+</footer>
+<noscript><p>浏览器未启用 JavaScript，可以直接播放。</p><ul><li><a href="small/00.mp4">00　下班以后，读庄子　00:46</a></li><li><a href="small/11.mp4">11　那一千个人　02:18</a></li><li><a href="small/10.mp4">10　三分钟　01:00</a></li><li><a href="small/06.mp4">06　两小时　02:31</a></li><li><a href="small/05.mp4">05　第十二个客户　02:54</a></li><li><a href="small/03.mp4">03　树的年终总结　03:18</a></li><li><a href="small/07.mp4">07　尾巴　01:13</a></li><li><a href="small/08.mp4">08　水回来以后　02:06</a></li><li><a href="small/09.mp4">09　鼓盆　01:14</a></li><li><a href="small/04.mp4">04　周一找我一下　02:12</a></li><li><a href="small/01.mp4">01　九万里　01:16</a></li><li><a href="small/02.mp4">02　你忙吧　01:20</a></li></ul></noscript>
+</div>
+<dialog id="room" aria-labelledby="curtitle">
+<header class="drawer"><div class="flex"><span id="curnum" class="nid"></span><h2 id="curtitle"></h2></div><div class="flex fo"><button class="pill" id="markfilm"></button><button data-act="sendfilm" class="pill send" aria-label="分享这部影片"><svg aria-hidden="true"><use href="#ico-shareIcon"/></svg></button><button aria-label="关闭播放" data-act="close" class="x"><svg><use href="#ico-close"/></svg></button></div></header>
+<div class="stage">
+<div class="screen">
+ <video playsinline webkit-playsinline controls controlslist="nodownload" id="movie" preload="none"></video>
+ <button aria-label="播放影片" data-act="begin" id="begin" hidden><svg class="play" aria-hidden="true"><use href="#ico-play"/></svg></button>
+ <span id="buffer" role="status" aria-label="缓冲中" hidden></span>
+ <button data-act="version" hidden id="slow">加载较慢，切到省流量版</button>
+ <div id="failure" hidden role="alert">视频暂时没能加载。<br><button data-act="retry">重试</button><a target="_blank" rel="noopener" id="playlink">单独播放 ↗</a></div>
+</div>
+<aside id="details"></aside>
+</div>
+<div class="flex controls"><button data-act="prev"><svg><use href="#ico-back"/></svg>上一部</button><button data-act="close">返回片单</button><button data-act="next">下一部<svg><use href="#ico-next"/></svg></button></div>
+</dialog>
+<dialog id="flash" aria-labelledby="ftitle">
+<header class="drawer"><div class="flex"><h2 id="ftitle">静音盲看</h2><span id="progress"></span></div><button aria-label="关闭盲看" data-act="close" class="x"><svg><use href="#ico-close"/></svg></button></header>
+<div class="flashbox">
+ <video id="sample" playsinline webkit-playsinline muted preload="none" hidden disablepictureinpicture></video>
+ <div id="after" aria-live="polite"></div>
+</div>
+<div class="flex controls"><button data-act="replay" id="again">重看一秒</button><span class="flashhint">原片开头 · 24 帧</span><button data-act="skip" id="skip">下一条<svg><use href="#ico-next"/></svg></button></div>
+</dialog>
+
+<dialog id="copyDialog" aria-labelledby="copyHeading">
+ <div class="flex"><h2 id="copyHeading">分享链接</h2><button data-act="close" class="x" aria-label="关闭分享"><svg aria-hidden="true"><use href="#ico-close"/></svg></button></div>
+ <p>长按下方地址即可复制链接。</p>
+ <input readonly aria-label="分享链接" id="manual">
+</dialog>
+<div hidden id="message" role="status"></div>
+<script>'use strict';
+const films={"00":{"title":"下班以后，读庄子","hook":"八个故事，哪一件你也遇到过？","sound":"配乐、拟音与旁白片段","style":"选片预告","intro":"从周五晚上的六个字，到辞职后只来了十二个人的分享会。画面上的编号对应片单。","book":"","today":"","refs":[],"quote":"","chap":[[0,"10 三分钟","00:00"],[4.25,"03 树的年终总结","00:04"],[9,"05 第十二个客户","00:09"],[14.25,"07 尾巴","00:14"],[18.75,"08 水回来以后","00:19"],[24.75,"06 两小时","00:25"],[29,"09 鼓盆","00:29"],[34,"11 那一千个人","00:34"]],"dur":"00:46","wide":true,"related":[],"rot":"横屏"},"11":{"title":"那一千个人","hook":"离了公司，我还剩多少本事？","sound":"普通话旁白＋画面文字","style":"剧场与金箔长卷","intro":"她在公司办会，台下坐满一千人。辞职后自己办，只来了十二个。简历上写着“独立策划千人大会”。这回，她盯着“独立”两个字看了很久。","book":"鲲变成鹏，翅膀大得像天边的云。写到这里，《逍遥游》笔锋一转，细说大风如何托起这双翅膀。飞得高，既要看翅膀，也得看当时的风。","today":"一千人到场，她把销售邀约、公众号招募都算成了自己的功劳。十二人到场，她又把自己的本事全扣掉了。直到早餐店老板说“选址得看人流量”，她追问，为何不租街对面便宜一半的铺子？上班的人走这边，过街买个包子要多等两次红灯。一位听众低头画起了那条街。她的本事，是把一句人人都懂的道理，追问到别人明天开店就能用。至于怎么把人请来，她还有得学。","refs":[["逍遥游","https://zh.wikisource.org/zh-hans/莊子/逍遙遊"]],"quote":"风之积也不厚，则其负大翼也无力。","chap":[[0,"一千与十二","00:00"],[32,"鲲、鹏和风","00:32"],[57.75,"那张分工表","00:58"],[82.91,"早餐店的选址","01:23"],[119.43,"重写简历","01:59"]],"dur":"02:18","wide":true,"related":["06","01"],"rot":"横屏"},"10":{"title":"三分钟","hook":"老板聊了三分钟，我慌了两天。","sound":"普通话旁白","style":"雨夜霓虹","intro":"周五晚上八点，老板发来“周一找我一下”。从报表第三页的一个数字，她一路想到了下个月的房贷。","book":"叶公子高接到出使齐国的命令。他担心办不成会受罚，早上才受命，当晚已经急到喝冰水。事情还没办，害怕失败的滋味先尝到了。","today":"老板没交代谈什么。她猜自己可能做错了什么，接着就按“我肯定做错了”去一遍遍翻旧账。周一，老板只想让她在两张照片里挑一张放进年报。那场批评没发生，那个周末却实实在在过去了。下次她问“咱们周一聊什么？我好提前准备”。能先问清的一件事，就少猜两天。","refs":[["人间世","https://zh.wikisource.org/zh-hans/莊子/人間世"]],"quote":"今吾朝受命而夕饮冰。","chap":[[0,"六个字","00:00"],[12.39,"周一的答案","00:12"],[26.72,"还没出发的使者","00:27"],[44.98,"空白里填了什么","00:45"]],"dur":"01:00","wide":false,"related":["04"],"rot":"竖屏"},"06":{"title":"两小时","hook":"有空刷两小时手机，没空看部电影？","sound":"普通话旁白","style":"群青粒子动画","intro":"同事说稿子一会儿发来。她想着等十分钟就好。等到九点，稿子只要改一个字，那部电影又没看成。","book":"把一杯水倒进地上的小坑，水能托起一根草，却托不起刚才装它的杯子。水还是那些水。草轻，浅浅一层就能浮起来。换成杯子，底儿就碰地了。","today":"刷一条视频，中途关掉也没关系。看电影要跟着人物进到故事里。每次想按播放，她都觉得消息马上要来，索性再等一等。十二个随时会被打断的十分钟，加起来和两小时一样长，用起来却差得很远。第二晚她先问急不急，跟同事约好九点半。她七点就敢按下播放了。","refs":[["逍遥游","https://zh.wikisource.org/zh-hans/莊子/逍遙遊"]],"quote":"水浅而舟大也。","chap":[[0,"电影和手机","00:00"],[42.39,"改一个字","00:42"],[61.5,"十二个十分钟","01:02"],[72.03,"同一杯水","01:12"],[113.6,"约好九点半","01:54"]],"dur":"02:31","wide":true,"related":["11","01"],"rot":"横屏"},"05":{"title":"第十二个客户","hook":"两张表对不上，怎么两边都没错？","sound":"普通话旁白＋画面文字","style":"木刻版画与红线","intro":"三月新客户，销售报十二家，财务报十一家。老板看向做月报的人。她挨个打电话，直到夜里十一点半才弄明白。","book":"庖丁起初只看见一整头牛。后来他摸清骨节的结构，让刀刃沿着空隙走。干了十九年，遇到筋骨交错的难处，他还会停下来，仔细看，慢慢动刀。文惠君听完，想到的是怎样保养生命。","today":"客户三月三十一日签约，四月一日付款。这两件事跨了月，表里却只有一栏“新增客户”。她越急着让两个数字相等，越得反复查每一笔都没错的账。庖丁沿着骨节之间的缝走。她顺着订单本来就有的两个时间点，把一栏拆成“签约”和“收款”。下次有人付款当天就退款，她先问这次要看付过款的人，还是月底还留下的人。少一回硬碰，做表的人也少熬一夜。","refs":[["养生主","https://zh.wikisource.org/zh-hans/莊子/養生主"]],"quote":"以无厚入有间。","chap":[[0,"差一家","00:00"],[32.63,"跨月的订单","00:33"],[53.13,"庖丁的刀","00:53"],[80.92,"一格拆两格","01:21"],[114.22,"当天退款","01:54"],[144.2,"交完表的人","02:24"]],"dur":"02:54","wide":false,"related":["02"],"rot":"竖屏"},"03":{"title":"树的年终总结","hook":"帮了所有人，年底挨批的却是我。","sound":"配乐、拟音与普通话旁白","style":"剪纸庭院与办公室","intro":"小区有人提议砍树，多划一个车位。为了保住树，她开始算每天有多少人在树下乘凉。算到“日均服务人次”，她愣住了。这张表她刚给自己填过。","book":"《人间世》写匠石嫌栎社树不合用。《山木》另写一棵树因不成材而免砍，一只雁却因不会叫而被杀。弟子问该怎么办，庄子说处在两者之间，紧接着就说这样仍会受累。","today":"为了保住树，她把乘凉的人次填进表格。可哪天没人乘凉，树就该砍了吗？她帮同事改了三十七次稿，同事觉得她靠得住，老板只看见她自己的项目延期。她想过干脆装不会，可那样照样要天天猜谁在打分。再被问起今晚能不能帮忙时，她愿意现在把卡住的地方一起想明白，也决定把晚上留给自己。她没有编出一个比加班更重要的理由。","refs":[["人间世","https://zh.wikisource.org/zh-hans/莊子/人間世"],["山木","https://zh.wikisource.org/zh-hans/莊子/山木"]],"quote":"材与不材之间，似之而非也，故未免乎累。","chap":[[0,"考核","00:00"],[9.8,"车位和树荫","00:10"],[44.98,"三十七次改稿","00:45"],[70.54,"两棵树和雁","01:11"],[111.57,"两头讨好","01:52"],[144.13,"今晚有事吗","02:24"]],"dur":"03:18","wide":true,"related":[],"rot":"横屏"},"07":{"title":"尾巴","hook":"升了美术总监，我还能画画吗？","sound":"配乐与画面文字","style":"立体纸绘书","intro":"她画了十年绘本，终于等到升职。老板替她高兴，说以后再也不用自己动手画了。她手里的铅笔停了。","book":"楚王派人来请庄子出仕。庄子问使者，神龟愿意死后被供在庙堂，还是活着在泥里拖着尾巴？站在庙堂外看，神龟受尽尊崇。换到龟的位置上，先得问一句，它还能过自己的日子吗？","today":"同一句“不用自己动手画了”，老板说的是她终于有人分担，她听见的却是，以后每天上班，最喜欢的那件事没了。名片能告诉她职位有多高，告诉不了她一天怎么过。所以她回信问，团队我愿意带，能不能每年留一本书让我亲手画？","refs":[["秋水","https://zh.wikisource.org/zh-hans/莊子/秋水"]],"quote":"吾将曳尾于涂中。","chap":[[0,"升职邀请","00:00"],[17.91,"庄子钓鱼","00:18"],[31.08,"神龟怎么选","00:31"],[59.69,"名片上没写的八小时","01:00"]],"dur":"01:13","wide":true,"related":[],"rot":"横屏"},"08":{"title":"水回来以后","hook":"互相替了上百次班，怎么一个晚上也没少熬？","sound":"普通话旁白＋画面文字","style":"孔雀绿与双鲤","intro":"每晚十二点，网店都得换一张海报。她家孩子发烧，我来守。第二天我赶早班机，她替我。值夜班时，我们最想听到的都是同一句话，“你先睡”。","book":"泉水干了，鱼靠彼此吐出的水沫维持湿润。接下来，庄子又让人想象另一种境况。在江湖里，鱼能游得很远，用不着时时惦记对方会不会干死。","today":"替一次班能救一次急。只要海报还得半夜手动发，每晚就总有一个人得醒着。她们拿着排班表去找技术同事，给店铺加上定时发布。后来两个人约吃饭，第一次用不着拿换班当开场白了。","refs":[["大宗师","https://zh.wikisource.org/zh-hans/莊子/大宗師"]],"quote":"相濡以沫，不如相忘于江湖。","chap":[[0,"你先睡","00:00"],[17,"零点的海报","00:17"],[41.35,"两个人的账","00:41"],[51.77,"两条鱼","00:52"],[85.13,"让水回来","01:25"],[102.92,"没发出去的话","01:43"]],"dur":"02:06","wide":false,"related":[],"rot":"竖屏"},"09":{"title":"鼓盆","hook":"爸爸去世后，妈妈连笑一下都觉得内疚。","sound":"配乐与画面文字","style":"石青与朱红","intro":"桌上只有一盘炒鸡蛋。我学着爸端菜的样子，敲两下碗，喊了声“张老师，您点的满汉全席！”妈笑了，立刻低下头。","book":"惠子来吊唁，听见庄子敲盆唱歌。庄子说妻子刚走时自己也十分难过。他从她的离去，往前想到她如何有了形体和生命，又把生死放回四时的变化里。","today":"女儿借了这个往前想的动作。她记得爸爸住院最后几天里的每个小时，却已经很久没提过爸妈一起吃的三十年晚饭。妈妈记得他每次敲三下。她刚才笑的时候，想起的也是他。片中的母女和那顿饭均为虚构，哀伤不需要按谁的时间表结束。","refs":[["至乐","https://zh.wikisource.org/zh-hans/莊子/至樂"]],"quote":"是其始死也，我独何能无概然？","chap":[[0,"笑了一下","00:00"],[3.97,"两声敲碗","00:04"],[20.07,"鼓盆而歌","00:20"],[50.51,"最后几天与三十年","00:51"],[66.96,"妈妈的筷子","01:07"]],"dur":"01:14","wide":true,"related":[],"rot":"横屏"},"04":{"title":"周一找我一下","hook":"“周一找我一下”拿走了我整个周末。","sound":"普通话旁白","style":"同题长版 · 雨夜火锅","intro":"朋友问要不要再点盘牛肉。我点了头，眼前却已经摊开整张报表。说了“好的”之后，我在脑子里跟老板开了两天的会。","book":"叶公子高还没到齐国，身体已承受了出使带来的担忧。事情还没发生，担忧占去的时间和精力却是真的。","today":"长版多讲了一个星期五。轮到她给小周发消息，才发现自己也顺手打了“周一找我一下”。这回她又补了一句，“就挑两张照片，不用准备。”同一件事，从发消息的人那头再看一次。","refs":[["人间世","https://zh.wikisource.org/zh-hans/莊子/人間世"]],"quote":"吾未至乎事之情，而既有阴阳之患矣。","chap":[[0,"火锅还在煮","00:00"],[37.85,"朝受命而夕饮冰","00:38"],[61.26,"周一见面","01:01"],[97.95,"能先问的事","01:38"],[109.44,"又一个周五","01:49"]],"dur":"02:12","wide":false,"related":["10"],"rot":"竖屏"},"01":{"title":"九万里","hook":"鹏飞到九万里高，低头会看见什么？","sound":"普通话旁白","style":"早期试作 · 水墨长卷","intro":"大鹏、水里的草叶、搁浅的杯子。一连串有关大小和远近的画面，从一只鸟的视角回到桌面。","book":"《逍遥游》先问天的苍青是本来的颜色，还是因为太远。接着把视点换到鹏的那一头，想象它往下看。","today":"从地上仰望，天是一片蓝。从鹏那边往下看，我们也在那片蓝色里。“我也是那只鸟的天空”是片中想象。同篇的另外两个故事，讲一场只来了十二个人的分享会，和一个想看电影的晚上。","refs":[["逍遥游","https://zh.wikisource.org/zh-hans/莊子/逍遙遊"]],"quote":"其视下也，亦若是则已矣。","chap":[[0,"换个视点","00:00"],[10.44,"一杯水","00:10"],[32.45,"鲲和鹏","00:32"],[54.95,"天空的颜色","00:55"]],"dur":"01:16","wide":false,"related":["06","11"],"rot":"竖屏"},"02":{"title":"你忙吧","hook":"爸爸说“你忙吧”，我就挂了。","sound":"普通话旁白","style":"早期试作 · 黑白木刻","intro":"父女之间那条电话线，在画面里变成了穿行于骨节之间的红线。最后，他们试着各忙各的，让电话一直通着。","book":"《养生主》里的庖丁熟悉骨节间的空隙，遇到特别难解的地方仍会谨慎放慢。","today":"父亲说“你忙吧”，女儿一直当作一句告别。有一天她晚挂了一会儿，才听见父亲接下去想说的话。片中的红线把刀刃的停顿和电话里的停顿连在一起。同篇的《第十二个客户》则讲了如何分清两件搅在一起的事。","refs":[["养生主","https://zh.wikisource.org/zh-hans/莊子/養生主"]],"quote":"视为止，行为迟，动刀甚微。","chap":[[0,"电话","00:00"],[13.69,"庖丁","00:14"],[37.28,"遇到难处","00:37"],[48.77,"第二通电话","00:49"]],"dur":"01:20","wide":false,"related":["05"],"rot":"竖屏"}},primary=["11","10","06","05","03","07","08","09"],others=['04','01','02'],all=[...primary,...others],hd=new Set(["00"]);
+const $=k=>document.getElementById(k), $all=q=>Array.from(document.querySelectorAll(q));
+const screenRoom=$('room'),flash=$('flash'),player=$('movie'),sample=$('sample'),copybox=$('copyDialog');
+const icon=id=>'<svg data-ico="'+id+'" class="'+id+'" aria-hidden="true"><use href="#ico-'+id+'"/></svg>';
+const key='zhuangzi.public.shortcuts.1',homeTitle=document.title;
+const mediaUrl=(n,small)=>(small?'small/':'media/')+n+'.mp4',poster=n=>'art/c'+n+'.jpg';
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+const button=(cls,att,title)=>'<button class="'+cls+'" '+att+'>'+title+'</button>';
+const hasFilm=n=>typeof n==='string'&&/^\d\d$/.test(n)&&Object.prototype.hasOwnProperty.call(films,n);
+const page=new URL('./',location.href);
+const linkFor=(what,n)=>{const u=new URL(page.href);if(what==='movie')u.searchParams.set('film',n);if(what==='list')u.searchParams.set('list',n.join(','));return u.href};
+const shared=[...new Set((new URL(location.href).searchParams.get('list')||'').slice(0,40).split(',').filter(n=>all.includes(n)))];
+const pageRoot=shared.length?linkFor('list',shared):page.href;
+const net=navigator.connection||navigator.mozConnection||navigator.webkitConnection;
+let liteWanted=!!(net&&(net.saveData||['slow-2g','2g','3g'].includes(net.effectiveType)));
+let current='00',filter='all',pocket=false,selected=new Set(),rotating=[],cur=0,practice='idle',roll=0,pending=null;
+let timer=0,late=0,toastTimer=0,loadno=0,recovered=false,shouldRun=false,resumeAt=0,initialFocus=null;
+try{
+ const stored=JSON.parse(localStorage.getItem(key)||'[]');
+ if(Array.isArray(stored))selected=new Set(stored.filter(n=>all.includes(n)));
+ const pref=localStorage.getItem('zhuangzi.quality.v1');
+ if(pref)liteWanted=pref==='low';
+}catch(_){}
+function popup(node){
+ if(node.open)return;
+ if(typeof node.showModal==='function')node.showModal();
+ else{node.setAttribute('open','');node.classList.add('old');node.style.display='block'}
+}
+function dismiss(node){
+ if(!node.open&&!node.hasAttribute('open'))return;
+ if(typeof node.close==='function')node.close();
+ else{node.style.display='none';node.removeAttribute('open');node.dispatchEvent(new Event('close'))}
+}
+function notice(s){
+ const n=$('message');
+ (screenRoom.open?screenRoom:document.body).appendChild(n);
+ n.textContent=s;n.hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>n.hidden=true,2450)
+}
+async function share(type){
+ if(type==='list'&&!selected.size)return;
+ const address=linkFor(type,type==='list'?[...selected]:current);
+ const title=type==='movie'?'《'+films[current].title+'》 · 下班以后，读庄子':type==='list'?'我的庄子片单':homeTitle;
+ if(typeof navigator.share==='function'&&window.matchMedia('(pointer: coarse)').matches){
+  try{await navigator.share({title,url:address});return}catch(e){if(e.name==='AbortError')return}
+ }
+ try{await navigator.clipboard.writeText(address);notice(type==='movie'?'本片链接已复制':type==='list'?'片单链接已复制':'选片室链接已复制')}
+ catch(_){$('manual').value=address;popup(copybox);$('manual').focus();$('manual').select()}
+}
+function card(n){
+ const f=films[n],picked=selected.has(n);
+ return '<article><button class="selectfilm" data-watch="'+n+'" aria-label="播放 '+f.title+'"><span class="pic"><img width="560" height="420" loading="lazy" decoding="async" src="art/t'+n+'.webp" alt=""><span class="time">'+f.dur+'</span></span><span class="cap"><span class="nid">'+n+'</span><span class="name">'+f.title+'</span><span class="shape">'+f.rot+'</span></span><span class="hook">'+esc(f.hook)+'</span></button>'+button('picker'+(picked?' picked':''),'data-mark="'+n+'" aria-label="'+(picked?'移出片单 ':'加入片单 ')+f.title+'" aria-pressed="'+picked+'"',icon('mark'))+'</article>'
+}
+function group(){
+ if(filter==='save')return [...selected];
+ if(filter==='rec')return shared;
+ return all.filter(n=>filter==='all'||(filter==='w'&&films[n].wide)||(filter==='t'&&!films[n].wide))
+}
+function list(which){
+ filter=which;
+ const mixed=which==='save'||which==='rec',set=group(),one=mixed?set:set.filter(n=>primary.includes(n)),two=mixed?[]:set.filter(n=>others.includes(n));
+ $('title').textContent=({save:'我的片单',all:'八个故事',w:'横屏故事',t:'竖屏故事',rec:'推荐片单'})[which];
+ $('counter').textContent=selected.size;
+ $('main').innerHTML=one.map(card).join('');
+ $('extras').innerHTML=two.map(card).join('');
+ $('appendix').hidden=!two.length;
+ $('empty').hidden=one.length>0;
+ $('share').hidden=which!=='save'||!one.length;
+ $('sharedtab').hidden=!shared.length;
+ $('listinfo').hidden=which!=='rec';
+ $all('[data-filter]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.filter===which)))
+}
+function reportChoice(){
+ const active=selected.has(current),b=$('markfilm');
+ b.innerHTML=icon('mark')+(active?'已选':'选入片单');b.setAttribute('aria-pressed',String(active));
+ b.hidden=current==='00';b.classList.toggle('picked',active);b.dataset.mark=current
+}
+function mark(n){
+ if(!all.includes(n))return;
+ if(selected.has(n))selected.delete(n);else selected.add(n);
+ try{localStorage.setItem(key,JSON.stringify([...selected]))}catch(_){}
+ list(filter);reportChoice()
+}
+function showQuality(){
+ const q=$('swap');
+ if(!q)return;
+ $('mode').textContent=pocket?'当前 360p':'当前 720p';
+ q.textContent=pocket?'切至高清':'切至省流量';
+ $('outlink').href=mediaUrl(current,pocket);
+ $('playlink').href=mediaUrl(current,pocket)
+}
+function describe(n){
+ const f=films[n];
+ $('curnum').textContent=n;
+ $('curtitle').textContent=f.title;
+ screenRoom.dataset.layout=f.wide?'wide':'tall';reportChoice();
+ const jump=f.chap.map(c=>button('chapter','data-seek="'+c[0]+'"','<time>'+c[2]+'</time>'+esc(c[1]))).join('');
+ const citations=f.refs.map(([a,b])=>'<a class="source" target="_blank" rel="noreferrer" href="'+b+'">《庄子·'+a+'》 ↗</a>').join('');
+ const alt=f.related.map(i=>button('','data-watch="'+i+'"',i+' · '+films[i].title+' ↗')).join('');
+ const rt='<div class="meta">'+f.rot+'　'+f.dur+'　'+f.style+'</div><h3>'+esc(f.hook)+'</h3><p>'+esc(f.intro)+'</p>';
+ const more=n==='00'?'':'<details><summary>原典与故事的联系 · 含结局</summary><blockquote>“'+esc(f.quote)+'”</blockquote>'+citations+'<p>'+esc(f.book)+'</p><p>'+esc(f.today)+'</p></details>';
+ const suggestions=n==='00'?'<div class="subfoot">'+button('btn key','data-watch="11"',icon('play')+'看《那一千个人》')+'</div>':(alt?'<div class="chaplabel">同一篇庄子的另一种讲法</div><div class="readnav">'+alt+'</div>':'');
+ const options='<div class="menu"><button class="pill" data-act="version" id="swap" '+(hd.has(n)?'':'hidden')+'></button><span id="mode"></span><button data-act="sendfilm" class="pill">'+icon('shareIcon')+'分享本片</button></div>';
+ const out='<div class="readnav subfoot"><a href="'+mediaUrl(n,pocket)+'" target="_blank" rel="noopener" id="outlink">单独播放 ↗</a></div>';
+ $('details').innerHTML=rt+options+'<p class="note">'+f.sound+'</p><div class="chaplabel">跳到这一段</div><nav aria-label="片段" class="pages">'+jump+'</nav>'+more+suggestions+out;
+ $('details').scrollTop=0;screenRoom.scrollTop=0;showQuality()
+}
+function ready(){
+ clearTimeout(timer);clearTimeout(late);
+ $('buffer').hidden=true;$('slow').hidden=true
+}
+function waiting(){
+ ready();
+ if(!shouldRun||player.paused&&!player.getAttribute('src'))return;
+ timer=setTimeout(()=>{if(shouldRun&&player.readyState<3&&!player.ended)$('buffer').hidden=false},800);
+ late=setTimeout(()=>{if(shouldRun&&player.readyState<3&&!pocket&&!player.ended)$('slow').hidden=false},5500)
+}
+function playHere(){
+ const k=loadno;shouldRun=true;
+ $('begin').hidden=true;waiting();
+ const p=player.play();
+ if(p)p.catch(e=>{
+  if(k!==loadno||e.name==='AbortError'||player.error)return;
+  shouldRun=false;ready();$('begin').hidden=false
+ })
+}
+function locate(t){
+ if(player.readyState>=1){player.currentTime=Math.max(0,Math.min(t,player.duration-.08));pending=null}else pending=t
+}
+function loadFilm(start,run){
+ ready();loadno++;resumeAt=start;pending=null;
+ $('failure').hidden=true;
+ $('begin').hidden=run;
+ player.poster=poster(current);
+ player.setAttribute('aria-label',films[current].title);
+ player.preload=run?'auto':'none';
+ player.src=mediaUrl(current,pocket);player.load();
+ if(start>0)locate(start);
+ shouldRun=run;
+ showQuality();
+ if(run)playHere()
+}
+player.addEventListener('loadedmetadata',()=>{if(pending!==null)locate(pending)});
+player.addEventListener('playing',()=>{shouldRun=true;ready();$('begin').hidden=true;$('failure').hidden=true});
+player.addEventListener('waiting',waiting);
+player.addEventListener('stalled',waiting);
+player.addEventListener('canplay',ready);
+player.addEventListener('pause',()=>{if(player.paused&&!player.error){ready();shouldRun=false}});
+player.addEventListener('ended',()=>{ready();shouldRun=false});
+player.addEventListener('error',()=>{
+ if(!screenRoom.open||!player.getAttribute('src')||!player.error)return;
+ const t=Math.max(0,pending??(player.currentTime||resumeAt));
+ if(!recovered&&hd.has(current)){
+  recovered=true;pocket=!pocket;loadFilm(t,shouldRun);notice(pocket?'已换用省流量版':'已换用高清版');return
+ }
+ ready();$('failure').hidden=false;$('begin').hidden=true;shouldRun=false
+});
+player.addEventListener('timeupdate',()=>{
+ if(!screenRoom.open)return;
+ const a=$all('[data-seek]'),t=player.currentTime;
+ if(t>0)resumeAt=t;
+ a.forEach((b,k)=>b.classList.toggle('hot',t>=Number(b.dataset.seek)&&(!a[k+1]||t<Number(a[k+1].dataset.seek))))
+});
+function project(n,record=true,run=true){
+ if(!hasFilm(n))return;
+ if(flash.open)dismiss(flash);
+ if(!screenRoom.open){initialFocus=document.activeElement;popup(screenRoom)}
+ const to=linkFor('movie',n);
+ if(record){try{if(history.state?.watch)history.replaceState({watch:n},'',to);else history.pushState({watch:n},'',to)}catch(_){}}
+ document.title=n==='00'?homeTitle:films[n].title+' · 下班以后，读庄子';
+ current=n;recovered=false;
+ pocket=!hd.has(n)||liteWanted;
+ describe(n);loadFilm(0,run)
+}
+function step(d){
+ let pool=group();
+ if(!pool.length)pool=all;
+ const j=pool.indexOf(current);
+ project(pool[j<0?(d>0?0:pool.length-1):(j+d+pool.length)%pool.length])
+}
+function toggle(){
+ if(!hd.has(current))return;
+ const t=pending??(player.ended?0:player.currentTime),run=!player.paused||shouldRun;
+ pocket=!pocket;liteWanted=pocket;recovered=false;
+ try{localStorage.setItem('zhuangzi.quality.v1',pocket?'low':'high')}catch(_){}
+ loadFilm(t,run);screenRoom.scrollTop=0
+}
+function stop(v){v.pause();v.removeAttribute('src');v.removeAttribute('poster');v.load()}
+function closeOpen(){
+ if(copybox.open)return dismiss(copybox);
+ if(flash.open)return dismiss(flash);
+ if(screenRoom.open){
+  if(history.state?.watch){player.pause();history.back()}
+  else dismiss(screenRoom)
+ }
+}
+screenRoom.addEventListener('cancel',e=>{e.preventDefault();closeOpen()});
+screenRoom.addEventListener('close',()=>{
+ if(screenRoom.open)return;
+ pending=null;loadno++;ready();shouldRun=false;stop(player);document.title=homeTitle;
+ $('message').hidden=true;document.body.appendChild($('message'));
+ if(initialFocus?.isConnected)initialFocus.focus({preventScroll:true})
+});
+window.addEventListener('popstate',()=>{
+ const n=new URL(location.href).searchParams.get('film');
+ if(hasFilm(n))project(n,false,false);
+ else if(screenRoom.open)dismiss(screenRoom)
+});
+flash.addEventListener('close',()=>{if(!flash.open){practice='idle';roll++;stop(sample);sample.hidden=true}});
+
+function shuffle(){
+ const a=primary.slice();
+ for(let j=a.length-1;j>0;j--){const k=Math.floor(Math.random()*(j+1));[a[j],a[k]]=[a[k],a[j]]}
+ return a
+}
+function test(){
+ $('skip').innerHTML='下一条'+icon('next');
+ rotating=shuffle();cur=0;practice='ready';
+ if(!flash.open)popup(flash);
+ $('after').hidden=false;sample.hidden=true;
+ $('progress').textContent='8 条';
+ $('after').innerHTML='<h2>只看开头的一秒。</h2><p>不开声音，暂时隐藏片名和简介。<br>画面消失后，看看自己记住了哪件事。</p><div class="menu center">'+button('btn key','data-act="replay"',icon('play')+'开始盲看')+'</div>';
+ $('again').disabled=$('skip').disabled=true
+}
+function single(){
+ const token=++roll;
+ sample.muted=true;sample.hidden=false;sample.style.visibility='hidden';practice='playing';$('after').hidden=true;
+ $('again').disabled=$('skip').disabled=true;
+ $('progress').textContent=String(cur+1).padStart(2,'0')+' / 08';
+ $('skip').innerHTML=(cur===rotating.length-1?'结束盲看':'下一条')+icon('next');
+ sample.src='flash/'+rotating[cur]+'.mp4';
+ sample.load();
+ const p=sample.play();if(p)p.catch(()=>{if(roll===token&&practice==='playing')after(false,true)})
+}
+sample.addEventListener('playing',()=>{if(practice==='playing'){sample.hidden=false;sample.style.visibility='visible'}});
+sample.addEventListener('ended',()=>{if(practice==='playing')after(false,false)});
+sample.addEventListener('error',()=>{if(practice==='playing'&&sample.getAttribute('src'))after(false,true)});
+function after(reveal,issue=false){
+ const n=rotating[cur],f=films[n];sample.hidden=true;$('after').hidden=false;practice='done';
+ $('again').disabled=$('skip').disabled=false;
+ let out='';
+ if(reveal){
+  out='<h2>'+esc(f.hook)+'</h2><p>'+n+' · '+f.title+'　'+f.dur+'</p><div class="menu center">'+button('btn key','data-watch="'+n+'"',icon('play')+'看全片')+button('btn '+(selected.has(n)?'picked':''),'id="revealmark" data-mark="'+n+'"',icon('mark')+(selected.has(n)?'已选':'选入片单'))+'</div>'
+ }else if(issue){
+  out='<h2>浏览器没能播放开头</h2><p>可以重播，或直接打开对应影片。</p><div class="menu center">'+button('btn key','data-act="replay"','再试一次')+button('btn','data-watch="'+n+'"','看全片')+'</div>'
+ }else{
+  out='<h2>刚才那个人遇到了什么？</h2><p>先用自己的话讲一句，再看看片子提出的问题。</p><div class="menu center">'+button('btn key','data-act="show"','看本片的问题')+'</div>'
+ }
+ $('after').innerHTML=out
+}
+
+function nextFirst(){
+ if(cur+1>=rotating.length)dismiss(flash);
+ else{cur++;single()}
+}
+function savedList(){list('save');$('listing').scrollIntoView({block:'start'})}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b||b.disabled)return;
+ const a=b.dataset;
+ if(a.watch)return project(a.watch);
+ if(a.mark){mark(a.mark);if(b.id==='revealmark')after(true);return}
+ if(a.filter)return list(a.filter);
+ if(a.seek!==undefined){locate(Number(a.seek));playHere();screenRoom.scrollTop=0;return}
+ const acts={version:toggle,test,skip:nextFirst,close:closeOpen,show:()=>after(true),replay:single,prev:()=>step(-1),next:()=>step(1),saved:savedList,sendfilm:()=>share('movie'),sendlist:()=>share('list'),send:()=>share('main'),begin:playHere,retry:()=>{recovered=false;loadFilm(resumeAt,true)}};
+ if(Object.prototype.hasOwnProperty.call(acts,a.act))acts[a.act]()
+});
+for(const dialog of [screenRoom,flash,copybox]){
+ dialog.addEventListener('click',e=>{if(e.target!==dialog)return;const r=dialog.getBoundingClientRect();
+ if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)closeOpen()})
+}
+if(typeof screenRoom.showModal!=='function'){
+ for(const d of [screenRoom,flash,copybox]){d.style.display='none';Object.defineProperty(d,'open',{get(){return this.hasAttribute('open')}})}
+}
+list(shared.length?'rec':'all');
+if(shared.length)requestAnimationFrame(()=>$('listing').scrollIntoView({block:'start',behavior:'instant'}));
+const init=new URL(location.href).searchParams.get('film')||location.hash.slice(1);
+if(init==='test')test();
+if(hasFilm(init)){
+ try{
+  if(!history.state?.watch){
+   history.replaceState({gallery:true},'',pageRoot);
+   history.pushState({watch:init},'',linkFor('movie',init))
+  }
+ }catch(_){}
+ project(init,false,false)
+}
+
+
+</script></body></html>

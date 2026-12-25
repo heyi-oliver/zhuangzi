@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; media-src 'self'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#0c1015"><meta name="robots" content="noindex"><link rel="icon" href="mark.svg" type="image/svg+xml"><title>只看一秒 · 八条开场盲看</title>
+<style>
+:root{--bg:#0c1015;--fg:#fff0d6;--glow:#f4b96f;--muted:#c4c1b8;--rule:#d7c2a32c;--sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft Yahei","Noto Sans CJK SC",sans-serif;--display:"Songti SC","Source Han Serif CN","Noto Serif CJK SC","SimSun",serif;--num:"SF Mono",Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;color:var(--fg);font:16px/1.65 var(--sans);background:var(--bg);min-height:100vh;min-height:100dvh;background-image:radial-gradient(ellipse at 50% 18%,#30232188,transparent 64%),radial-gradient(ellipse at 88% 85%,#1d303880,transparent 46%);background-attachment:fixed}
+[hidden]{display:none!important}
+button,textarea{font:inherit;color:inherit;-webkit-tap-highlight-color:transparent;border:1px solid #ffffff30;border-radius:8px;background:#cdc3ab06;color:var(--fg)}
+button{cursor:pointer;padding:9px 18px;min-height:44px;touch-action:manipulation;transition:background-color .18s,border-color .18s}
+button:hover,button[aria-pressed=true]{border-color:var(--glow);color:var(--glow);background:#fabe7117}
+button[aria-pressed=true]{box-shadow:inset 0 0 0 1px var(--glow)}
+button:focus-visible,textarea:focus-visible{outline:2px solid var(--glow);outline-offset:4px}
+.primary{background:var(--fg);color:#171219;border:0;font-weight:600}
+.primary:hover{background:#fed499;color:#171219}
+.primary svg{width:14px;height:14px;vertical-align:-1px;fill:currentColor;margin-right:9px}
+h1,h2,p{margin:0}
+h1,h2{font-family:var(--display);line-height:1.36}
+h1{font-size:clamp(39px,7vw,62px);letter-spacing:.07em}
+h2{font-size:clamp(27px,4vw,39px);letter-spacing:.05em}
+p{color:var(--muted)}
+main{max-width:850px;margin:0 auto;padding:0 30px;display:flex;flex-direction:column;min-height:100vh;min-height:100dvh}
+header,.row{display:flex;align-items:center;justify-content:space-between;gap:18px}
+header{height:69px;border-bottom:1px solid var(--rule);flex-shrink:0}
+.brand{display:flex;align-items:center;gap:11px;font-size:15px;font-weight:600;letter-spacing:.1em}
+.brand svg{width:25px;height:25px;stroke:var(--glow);fill:none;stroke-width:1.7;stroke-linecap:round}
+#count{font:13px var(--num);letter-spacing:.055em;color:var(--glow)}
+#intro{text-align:center;margin:auto;padding:35px 0 46px;width:100%}
+#intro p{margin:15px auto 24px;line-height:1.95}
+#start{font-size:17px;padding:12px 32px}
+.medal{display:block;margin:auto auto 22px;width:min(32vh,238px);width:min(32dvh,238px);min-width:126px;overflow:visible}
+.medal circle,.medal path,.medal line{vector-effect:non-scaling-stroke}
+.medal .hand{transform-origin:130px 130px;animation:sweep 12s linear infinite}
+@keyframes sweep{to{transform:rotate(360deg)}}
+#form{width:min(100%,580px);margin:auto;padding:28px 0 36px}
+#track{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:8px;margin:0 0 31px}
+#track i{height:3px;background:#d7c2a325;border-radius:2px}
+#track .prev{background:#f3bb7880}
+#track .now{background:var(--glow)}
+#form p{font-size:15px;margin:8px 0 20px;line-height:1.7}
+textarea{width:100%;display:block;resize:vertical;min-height:84px;padding:14px 16px;background:#070a0e7a;font-size:17px;color:var(--fg);line-height:1.7;}
+textarea::placeholder{color:#a09b92;font-size:15px}
+#pick{display:flex;gap:11px;margin:18px 0 24px}
+#pick button{padding:10px 6px;flex:1;font-size:15px}
+#next{width:100%;padding:12px 15px}
+#form .micro,.micro{font-size:13px;line-height:1.8;color:#aca69f;margin:18px auto 0;text-align:center;max-width:570px}
+#film{position:fixed;inset:0;background:#050608;display:grid;place-items:center;z-index:10}
+#movie{width:100%;height:100%;object-fit:contain;position:absolute;inset:0}
+#problem{margin:auto;text-align:center;padding:24px}
+#problem p{margin:12px 0 24px}
+#done{width:100%;padding:36px 0}
+#done h1{font-size:clamp(29px,5vw,43px)}
+#done>.row{flex-wrap:wrap;gap:16px}
+#done>p{margin-top:14px;font-size:15px}
+article{padding:21px 0;border-top:1px solid var(--rule);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);align-items:start;gap:22px}
+article:first-child{margin-top:24px}
+article h3{font:600 20px/1.55 var(--display);margin:6px 0 10px}
+.read{font-size:13px;padding:4px 13px;min-height:35px}
+article p{font-size:16px;overflow-wrap:anywhere;white-space:pre-wrap;margin:6px 0 7px;color:#e5dfd3}
+article small{font-size:13px;color:var(--glow)}
+article small em{font:13px var(--num);margin-right:6px}
+article .tag{font-size:13px;color:#b8b3ad;display:inline-block}
+#endrow{border-top:1px solid var(--rule);padding-top:22px;font-size:14px}
+#endrow p{font-size:13px}
+#endrow button{white-space:nowrap}
+#status{color:var(--glow)}
+@media (max-width:560px){
+ main{padding:0 21px}
+ header{height:58px}
+ #intro{padding:20px 0 38px}
+ #intro p{font-size:15px}
+ #form{padding-top:22px}
+ .medal{width:min(48vw,24dvh);margin-bottom:23px}
+ #track{margin-bottom:23px;gap:5px}
+ #pick{gap:7px}
+ #pick button{font-size:14px}
+ article{display:block;padding:15px 0}
+ article>div:first-child{position:relative}
+ article h3{font-size:18px;margin:6px 0 10px}
+ article p{font-size:15px;margin:2px 0}
+ .read{position:absolute;top:-4px;right:0;padding:2px 9px;min-height:30px;font-size:12px}
+ #done{padding-top:25px}
+ #done>.row:first-child{display:block}
+ #save{font-size:14px;margin-top:15px;min-height:38px;padding:7px 16px}
+ #endrow{gap:8px}
+}
+@media (max-width:350px){#pick button{font-size:13px}.brand{font-size:14px}main{padding:0 16px}}
+@media (orientation:landscape) and (max-height:525px){.medal{display:none}#intro{padding:15px 0}#intro p{margin:10px auto 14px}.micro{margin-top:11px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style></head><body>
+<main>
+<header>
+ <div class="brand"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M10.5 2h7M14 2v3.2m7.6 2.2 2.6-2.6"/><circle cx="14" cy="15.5" r="10.3"/><path d="m14 9.2 0 6.3 4 2.1"/></svg>开场盲看</div>
+ <span id="count">8 条 · 每条 1 秒</span>
+</header>
+<section id="intro">
+ <svg class="medal" aria-hidden="true" viewBox="0 0 260 260">
+ <defs><radialGradient id="wash"><stop stop-color="#df7930" stop-opacity=".15"/><stop offset=".82" stop-color="#db612b" stop-opacity=".04"/><stop offset="1" stop-color="#dc6724" stop-opacity="0"/></radialGradient>
+ <linearGradient id="circle" x2="70%" y2="100%"><stop stop-color="#8b5d35"/><stop offset=".54" stop-color="#ffcf80"/><stop offset="1" stop-color="#c86839"/></linearGradient></defs>
+ <circle cx="130" cy="130" r="130" fill="url(#wash)"/><circle cx="130" cy="130" r="121" stroke="#e8b878" stroke-opacity=".22" fill="none"/>
+ <circle cx="130" cy="130" r="92" stroke="url(#circle)" stroke-width="1.3" fill="none"/><g id="ticks"></g>
+ <g class="hand"><path d="M130 2v29" stroke="#ffdea1" stroke-width="1.25"/><circle cx="130" cy="9" r="4.5" fill="#ffe1a6"/></g>
+ <path d="M114 87q19-6 25-13l3 1-1 18v70q0 8 5 9l13 1v4h-57v-4l14-1q7-1 7-9V94l-16 2-1-5Z" fill="#ffedce"/>
+ <path d="M162 80l6-14 5 2-9 13Zm11 0 6-14 5 2-9 13Z" fill="#ffca77"/>
+ <path d="M90 196h80" stroke="#df975a" stroke-width="1"/>
+ </svg>
+ <h1>只看一秒</h1>
+ <p>八个开场，随机播放，全程静音。<br>画面消失后，说说你记住了什么。<br>最后再看片名。</p>
+ <button id="start" class="primary"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="m2 2q0-2 2-.9L16 8q2 1 0 2L4 17q-2 1-2-1Z"/></svg>开始盲看</button>
+ <div class="micro">无需登录。回答只留在本页，可在结束后自行导出。</div>
+</section>
+<section id="film" hidden><video id="movie" muted playsinline webkit-playsinline disablepictureinpicture preload="auto" aria-label="一秒无声开场"></video></section>
+<section id="problem" hidden>
+<h2 id="errmsg">刚才没能播放</h2>
+<p>请检查网络，或在手机浏览器里重新打开。</p>
+<button class="primary" id="retry">重新播放</button></section>
+<section id="form" hidden>
+ <div id="track" aria-hidden="true"></div>
+ <h2 id="question">刚才看到了什么？</h2>
+ <p>记得几个字、一个动作，都可以写下来。</p>
+ <textarea id="recall" rows="2" aria-label="刚才看到了什么" maxlength="160" autocomplete="off" spellcheck="false" placeholder="用自己的话说一句，也可以留空"></textarea>
+ <div id="pick" role="group" aria-label="第一反应">
+ <button aria-pressed="false">想接着看</button><button aria-pressed="false">会划走</button><button aria-pressed="false">没看清</button>
+ </div>
+ <button id="next" class="primary">下一条　→</button>
+ <p class="micro">答完八条就能重看。刷新页面会清空本次记录。</p>
+</section>
+<section id="done" hidden>
+ <div class="row"><h1>刚才的八个开场</h1><button class="primary" id="save">导出这次记录</button></div>
+ <p>按播放顺序排列。这里列出每条开场说了什么，方便和你的第一反应对照。</p>
+ <p id="status" role="status" hidden></p>
+ <p><a style="color:var(--glow)" href="./">前往选片室看全片 ↗</a></p><div id="rows"></div>
+ <div class="row" id="endrow"><p>再看一轮会清空本次回答，重新打乱顺序。</p><button id="reset">再看一轮</button></div>
+</section>
+</main>
+<noscript>请启用浏览器的 JavaScript 以播放这些一秒开场。</noscript>
+<script>
+'use strict';
+const list=[{"id":"11","title":"那一千个人","open":"离了公司，我还剩多少本事？","src":"flash/11.mp4"},{"id":"10","title":"三分钟","open":"老板聊了三分钟，我慌了两天。","src":"flash/10.mp4"},{"id":"06","title":"两小时","open":"有空刷两小时手机，没空看一部电影？","src":"flash/06.mp4"},{"id":"05","title":"第十二个客户","open":"两张表对不上，两边都没错？","src":"flash/05.mp4"},{"id":"03","title":"树的年终总结","open":"帮了所有人，挨批的却是我。","src":"flash/03.mp4"},{"id":"07","title":"尾巴","open":"升了美术总监，我还能画画吗？","src":"flash/07.mp4"},{"id":"08","title":"水回来以后","open":"值夜班，最盼同事说“你先睡”。","src":"flash/08.mp4"},{"id":"09","title":"鼓盆","open":"爸去世后，妈连笑一下，都觉得对不起他。","src":"flash/09.mp4"}];
+const el=k=>document.getElementById(k), video=el('movie'), choices=Array.from(el('pick').children), pages=['intro','film','form','problem','done'];
+const pad=n=>String(n).padStart(2,'0');
+for(let i=0;i<72;i++){
+ const t=document.createElementNS('http://www.w3.org/2000/svg','line');
+ const k=i%6===0;
+ for(const [key,val] of Object.entries({x1:130,y1:16,x2:130,y2:k?29:21,stroke:k?'#f6bf7b':'#a78560','stroke-width':k?1.65:1,transform:'rotate('+(i*5)+' 130 130)'}))t.setAttribute(key,val);
+ el('ticks').appendChild(t)
+}
+let which=0,deck=[],records=[],playing=false,repeat=false,previous=0,serial=0,pick='';
+function page(name){
+ for(const p of pages)el(p).hidden=p!==name;
+ if(name==='film')document.body.style.overflow='hidden';else document.body.style.overflow='';
+ if(name!=='film')window.scrollTo(0,name==='done'?previous:0)
+}
+function begin(){
+ deck=list.slice();records=[];previous=0;which=0;pick='';
+ for(let i=deck.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[deck[i],deck[j]]=[deck[j],deck[i]]}
+ el('rows').replaceChildren();el('status').hidden=true;playFilm(false)
+}
+function playFilm(again){
+ if(playing)return;
+ playing=true;repeat=again;const token=++serial;
+ if(again)previous=window.scrollY;
+ el('count').textContent=pad(which+1)+' / 08';
+ video.muted=true;video.style.visibility='hidden';
+ page('film');el('recall').blur();
+ video.src=deck[which].src;video.load();
+ const req=video.play();if(req)req.catch(()=>{if(token===serial)problem(false)})
+}
+function problem(interrupt){
+ if(!playing)return;playing=false;serial++;video.pause();video.style.visibility='hidden';
+ el('errmsg').textContent=interrupt?'上一条播放中断了':'刚才没能播放';
+ page('problem')
+}
+function choice(b){
+ pick=b===null?'':b.textContent;
+ for(const x of choices)x.setAttribute('aria-pressed',String(x===b));
+}
+for(const b of choices)b.addEventListener('click',()=>choice(b.textContent===pick?null:b));
+video.addEventListener('playing',()=>{if(playing)video.style.visibility='visible'});
+video.addEventListener('error',()=>problem(false));
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&playing)problem(true)});
+video.addEventListener('ended',()=>{
+ if(!playing)return;
+ playing=false;video.style.visibility='hidden';
+ if(repeat){el('count').textContent='08 / 08';page('done');return}
+ choice(null);el('recall').value='';
+ el('track').innerHTML=deck.map((f,i)=>'<i class="'+(i<which?'prev':i===which?'now':'')+'"></i>').join('');
+ el('next').textContent=which===7?'查看八条记录':'下一条　→';
+ page('form');
+});
+el('start').onclick=begin;el('retry').onclick=()=>playFilm(repeat);el('reset').onclick=begin;
+el('next').onclick=()=>{
+ if(playing||el('form').hidden)return;
+ records.push({reaction:pick||'未选择',answer:el('recall').value.trim()||'未填写'});
+ if(which<deck.length-1){which++;playFilm(false)}else report()
+};
+function add(root,tag,str,cls){
+ const b=document.createElement(tag);b.textContent=str;if(cls)b.className=cls;root.appendChild(b);return b
+}
+function report(){
+ const wrap=el('rows');wrap.replaceChildren();
+ records.forEach((r,i)=>{
+  const film=deck[i],a=add(wrap,'article',''),l=add(a,'div',''),right=add(a,'div','');
+  add(l,'small','第 '+(i+1)+' 条　《'+film.title+'》');
+  add(l,'h3',film.open);
+  const button=add(l,'button','重看一秒','read');
+  button.setAttribute('aria-label','重看第 '+(i+1)+' 条');
+  button.onclick=()=>{which=i;playFilm(true)};
+  const watch=add(l,'a','看全片 ↗');watch.setAttribute('href','./?film='+film.id);watch.target='_blank';watch.rel='noopener';watch.style.cssText='display:inline-block;font-size:14px;color:#edbd82;padding:4px 12px;text-decoration:none';
+  add(right,'small','我的回答');add(right,'p',r.answer);add(right,'span',r.reaction,'tag')
+ });
+ previous=0;page('done')
+}
+el('save').onclick=()=>{
+ const header='只看一秒　·　八条开场盲看\n按实际播放顺序排列，原片前 24 帧，静音。回答和意愿均可留空。\n\n';
+ const lines=records.map((r,i)=>'第 '+(i+1)+' 条　'+deck[i].id+'《'+deck[i].title+'》\n开场　'+deck[i].open+'\n回答　'+r.answer+'\n第一反应　'+r.reaction).join('\n\n');
+ const link=URL.createObjectURL(new Blob(['\ufeff',header,lines],{type:'text/plain;charset=utf-8'}));
+ const a=document.createElement('a');a.href=link;a.download='开场盲看记录.txt';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(link),5000);
+ el('status').textContent='已请求浏览器保存「开场盲看记录.txt」。';el('status').hidden=false
+};
+</script></body></html>
